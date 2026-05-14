@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "95010729835",
+    "project_id": "proveta-c0d43",
+    "storage_bucket": "proveta-c0d43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95010729835:android:fec780f953af138eb4a62e",
+        "android_client_info": {
+          "package_name": "com.example.proveta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIQNr5UoICWczjtfSuCgc7Y703x7M9vrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
